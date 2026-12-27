@@ -1,22 +1,35 @@
-HTML environment 
-    IDE, Git and GitHub
-Basic HTML structure
-    Head, body
-Bsic Tags, Styling, Debugging (HTML validator), comment
-    Tags, attributes, element, content
-    Pair tag, container tag, empty tag, meta tag
-Headings, Paragraphs, line breaks, horizontal rule
-Semantic and Non-Semantic HTML
-Semantic tags: Header, footer, main, form, table, section
-Non-Semantic: div, span
-Text formating tags: 
-    Strong(bold), em(italic), mark, del(deleted), sup, sub, entities(unicode table)
-List: 
-    Ol(ordered list), ul(unordered list), li(list item)
-Table: table tag
-    thead(table head), tbody(table body), tr(table row), td(table data)
-Link & Navigation: a(ancor) tag, href, target, title(info)
-    Absolute link(full link), relative link(local link), target
-Image: img tag, attributes: src, alt
-form: form tag, level, input, button
-Deploy
+Basic HTML
+    HTML environment 
+        IDE, Git and GitHub
+    Basic HTML structure
+        Head, body
+    Bsic Tags, Styling, Debugging (HTML validator), comment
+        Tags, attributes, element, content
+        Pair tag, container tag, empty tag, meta tag
+    Headings, Paragraphs, line breaks, horizontal rule
+    Semantic and Non-Semantic HTML
+    Semantic tags: Header, footer, main, form, table, section
+    Non-Semantic: div, span
+    Text formating tags: 
+        Strong(bold), em(italic), mark, del(deleted), sup, sub, entities(unicode table)
+    List: 
+        Ol(ordered list), ul(unordered list), li(list item)
+    Table: table tag
+        thead(table head), tbody(table body), tr(table row), td(table data)
+    Link & Navigation: a(ancor) tag, href, target, title(info)
+        Absolute link(full link), relative link(local link), target
+    Image: img tag, attributes: src, alt
+    form: form tag, level, input, button
+    Deploy: open repo, goto setting --> page --> select main branch, save and wait for link.
+Intermediate HTML
+    Meta tag and SEO: keywords, description, author
+    font-awesome icons & google font: fontawesome website, fontawesome cdn(inside head), google font website, 
+    Advanced table: row span and collumn span
+    Advanced form: input type (text, email, password, radio, checkbox, button, file, tell, date, time, url, week, month, search)
+        select, option, attribute: value
+    form data collection: formspree website; sign up -> create project -> create form(selected email) -> get endpoint link -> add action
+        and method in form tag. done. 
+    multimedia: video attribute control, source attribute: src, type. iframe tag for adding website (google, map, youtube)
+    HTML5 elements : https://www.tutorialrepublic.com/html-reference/html5-tags.php 
+        progress, meter
+    

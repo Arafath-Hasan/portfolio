@@ -4,6 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
+
+    <!-- font-awesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- google font link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            Background-color: #c1e9ca;
+            font-family: "Playfair Display", serif;
+        }
+    </style>
 </head>
 <body>
     <header>
@@ -36,13 +51,30 @@
                 </tr>
                 <tr>
                     <td>CSS</td>
-                    <td>Intermediate</td>
+                    <td rowspan="2">Intermediate</td>
                 </tr>
                 <tr>
                     <td>JavaScript</td>
-                    <td>Intermediate</td>
                 </tr>
             </table>
+        </section>
+        <section id="skill_progress">
+            <h3>Skill Progress</h3>
+            <div>
+                <label for="html">HTML:</label>
+                <progress id="html" value="75" max="100"></progress>
+            </div>
+            <div>
+                <label for="css">CSS:</label>
+                <progress id="css" value="60" max="100"></progress>
+            </div>
+            <div>
+                <label for="javascript">JavaScript:</label>
+                <progress id="javascript" value="50" max="100"></progress>
+            </div>
+            <h3>Experience</h3>
+            <label for="experience">Years of Experience:</label>
+            <meter id="experience" value="3" min="0" max="10"></meter>
         </section>
         <section id="projects">
             <h2>Projects</h2>
@@ -75,7 +107,14 @@
         </section>
     </main>
     <footer>
+        <h3>Follow me</h3>
+        <ul>
+            <li><i class="fa-brands fa-github"></i><a href="https://github.com/Arafath-Hasan" target="_blank">GitHub</a></li>
+            <li><i class="fa-brands fa-linkedin"></i><a href="https://www.linkedin.com/in/arafath-hasan" target="_blank">LinkedIn</a></li>
+            <li><i class="fa-brands fa-youtube"></i><a href="https://www.youtube.com/@GamingGenie-Storm" target="_blank">Youtube</a></li>
+        </ul>
         <p>&copy;My Portfolio. All rights reserved.</p>
+        <p>Developed with ❤️</p>
     </footer>
 </body>
 </html>
