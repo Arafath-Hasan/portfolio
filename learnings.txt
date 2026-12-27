@@ -1,0 +1,22 @@
+HTML environment 
+    IDE, Git and GitHub
+Basic HTML structure
+    Head, body
+Bsic Tags, Styling, Debugging (HTML validator), comment
+    Tags, attributes, element, content
+    Pair tag, container tag, empty tag, meta tag
+Headings, Paragraphs, line breaks, horizontal rule
+Semantic and Non-Semantic HTML
+Semantic tags: Header, footer, main, form, table, section
+Non-Semantic: div, span
+Text formating tags: 
+    Strong(bold), em(italic), mark, del(deleted), sup, sub, entities(unicode table)
+List: 
+    Ol(ordered list), ul(unordered list), li(list item)
+Table: table tag
+    thead(table head), tbody(table body), tr(table row), td(table data)
+Link & Navigation: a(ancor) tag, href, target, title(info)
+    Absolute link(full link), relative link(local link), target
+Image: img tag, attributes: src, alt
+form: form tag, level, input, button
+Deploy
