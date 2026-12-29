@@ -20,7 +20,7 @@ Basic HTML
         Absolute link(full link), relative link(local link), target
     Image: img tag, attributes: src, alt
     form: form tag, level, input, button
-    Deploy: open repo, goto setting --> page --> select main branch, save and wait for link.
+    Deploy: open repo, goto setting --> page --> select main branch, save and wait for link. another website netlify
 Intermediate HTML
     Meta tag and SEO: keywords, description, author
     font-awesome icons & google font: fontawesome website, fontawesome cdn(inside head), google font website, 
