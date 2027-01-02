@@ -1,17 +1,17 @@
 :root{
-    --primary-color: #f5f5f5;
-    --secondary-color: #333;
+    --primary-color: #333;
+    --secondary-color: #f5f5f5;
     --accent-color: #ff6347;
     --font-family: 'Playfair Display', serif;
-    --card-background-color: #ffffff;
+    --card-background-color: #383434;
     --card-border-color: #cccccc;
-    --card-shadow-color: rgba(0, 0, 0, 0.1);
+    --card-shadow-color: rgba(247, 242, 242, 0.295);
 
 }
 main {
     padding: 20px;
     margin:auto;
-    width: 80%;
+    width: 90%;
 }
 body {
     margin: 0;
@@ -22,6 +22,7 @@ body {
 }
 .card {
     background-color: var(--card-background-color);
+    color: var(--secondary-color);
     border: 1px solid var(--card-border-color);
     box-shadow: 0 4px 8px var(--card-shadow-color);
     padding: 20px;
@@ -44,23 +45,29 @@ textarea {
     margin-bottom: 10px;
 }
 header {
-    background-color: var(--secondary-color);
-    color: white;
+    background-image: url(resources/headerBG.jpg);
+    background-size: cover;
+    color: var(--secondary-color);
     padding: 20px;
     text-align: center;
     font-style: italic;
     font-weight: bold;
-    font-size: 1.2rem;
+    font-size: 1.6rem;
+    position:sticky;
+    top: 0;
+    width: 100%;
 
 }
 nav ul li{
     list-style-type: none;
     padding: 0;
+    display: inline;
+    margin: 0 10px;
     
 }
 
 footer {
-    background-color: var(--secondary-color);
+    background-color: var(--primary-color);
     color: white;
     padding: 10px;
     text-align: center;
@@ -111,9 +118,11 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
+    
 }
 table, th, td {
     border: 1px solid var(--secondary-color);
+    border-radius: 5px;
 }
 th, td {
     padding: 10px;
@@ -121,5 +130,5 @@ th, td {
 }
 th {
     background-color: var(--secondary-color);
-    color: white;
+    color: Black;
 }
