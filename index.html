@@ -13,12 +13,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
-    <style>
-        body{
-            Background-color: #c1e9ca;
-            font-family: "Playfair Display", serif;
-        }
-    </style>
+    
+    <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
     <header>
@@ -34,6 +31,10 @@
         </nav>
     </header>
     <main>
+        <section id="introduction">
+            <h2>Introduction</h2>
+            <p>Hello! I'm Arafath Hasan, a passionate full-stack developer with experience in creating dynamic and responsive websites. I enjoy turning ideas into reality through code.</p>
+        </section>
         <section id="about">
             <h2>About Me</h2>
             <p>This is a brief introduction about myself.</p>
@@ -101,8 +102,12 @@
                 <label for="comment">Comment:</label>
                 <textarea name="comment" id="comment" rows="4" cols="50"></textarea>
                 <br>
-                <input type="submit" value="Submit">
-                <input type="reset" value="Reset">
+                <button type="submit" value="Submit" id="submitBtn">
+                    Submit
+                </button>
+                <button type="reset" value="Reset" id="resetBtn">
+                    Reset
+                </button>
             </form>
         </section>
     </main>

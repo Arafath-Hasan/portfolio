@@ -1,0 +1,12 @@
+Basic CSS
+    Intro
+    adding CSS- inline css, enternal css, external css
+    Syntax & selectors- element/tag, grouping(multiple separated with comma), id, class, 
+        nasted, universal(*), attribute, pseudo element(:) & class(::)
+    CSS3 Variable- having variable for different values
+    css specificity- priority order of selectors (ID > class > elements)
+    Typography- font properties(size, weight, style, family, color, icon, alignment, decoration)
+    Box model
+    Background properties
+    Basic layout- float, positioning, 
+    design a card
