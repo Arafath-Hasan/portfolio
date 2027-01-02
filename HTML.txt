@@ -33,3 +33,20 @@ Intermediate HTML
     HTML5 elements : https://www.tutorialrepublic.com/html-reference/html5-tags.php 
         progress, meter
     
+Advance HTML
+    more advanced form
+        input type: color, range. 
+        Datalist: craete list and change the input type to list and set the id value. 
+        fieldset tag: to group multiple input field, legend tag to name the group. 
+    web accessibility
+        builtin tool in inspect: lighthouse; 
+        axe devtools extension in chrome
+        Advices: must use Semantic tags, use lang attribute, use ordered heading tags, 
+            for images always use alt text, contrast ratio(contrast checker website ratio  4.5 : 1), use meaningfull link text. 
+            in form element [level (for) + input (id) value must same]
+            use meta tags
+    HTML5 API
+    HTML templates and web components
+    Sources for symbols(symbol.cc)(copychar.cc), icons(fontawesome website), emojis
+        (emojipedia website), colors (colorhunt.co)
+    Learning resources: MDN HTML, W3 school, htmldog.com
