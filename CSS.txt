@@ -6,7 +6,7 @@ Basic CSS
     CSS3 Variable- having variable for different values
     css specificity- priority order of selectors (ID > class > elements)
     Typography- font properties(size, weight, style, family, color, icon, alignment, decoration)
-    Box model
+    Box model- (height, width, margine, border, padding, content)
     Background properties
     Basic layout- float, positioning, 
     design a card

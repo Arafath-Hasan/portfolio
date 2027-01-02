@@ -3,15 +3,30 @@
     --secondary-color: #333;
     --accent-color: #ff6347;
     --font-family: 'Playfair Display', serif;
+    --card-background-color: #ffffff;
+    --card-border-color: #cccccc;
+    --card-shadow-color: rgba(0, 0, 0, 0.1);
 
 }
-
+main {
+    padding: 20px;
+    margin:auto;
+    width: 80%;
+}
 body {
     margin: 0;
     padding: 0;
     font-family: var(--font-family);
     background-color: var(--primary-color);
     color: var(--secondary-color);
+}
+.card {
+    background-color: var(--card-background-color);
+    border: 1px solid var(--card-border-color);
+    box-shadow: 0 4px 8px var(--card-shadow-color);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
 }
 header {
     background-color: var(--secondary-color);
