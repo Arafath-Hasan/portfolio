@@ -28,6 +28,21 @@ body {
     margin: 20px;
     border-radius: 10px;
 }
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--secondary-color);
+    border-radius: 5px;
+    resize: vertical;
+    height: 50px;
+}
+.form-control {
+    width: 60%;
+    padding: 10px;
+    border: 1px solid var(--secondary-color);
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
 header {
     background-color: var(--secondary-color);
     color: white;
